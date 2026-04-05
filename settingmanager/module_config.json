@@ -1,0 +1,177 @@
+{
+  "modules": [
+    {
+      "name": "general",
+      "description": "通用设置",
+      "settings": [
+        {
+          "key": "font_size",
+          "type": "number",
+          "value": 14,
+          "describe": "字体大小"
+        },
+        {
+          "key": "max_files",
+          "type": "number",
+          "value": 10,
+          "describe": "最大同时打开文件数"
+        },
+        {
+          "key": "allowed_extensions",
+          "type": "array",
+          "value": [
+            ".json",
+            ".txt",
+            ".md",
+            ".readhis"
+          ],
+          "describe": "允许的文件扩展名"
+        },
+        {
+          "key": "max_file_size",
+          "type": "number",
+          "value": 10485760,
+          "describe": "最大文件大小（MB）"
+        }
+      ]
+    },
+    {
+      "name": "ollama",
+      "description": "Ollama 设置",
+      "settings": [
+        {
+          "key": "url",
+          "type": "string",
+          "value": "http://127.0.0.1:11434",
+          "describe": "Ollama URL"
+        },
+        {
+          "key": "enable",
+          "type": "boolean",
+          "value": true,
+          "describe": "启用 Ollama 集成"
+        },
+        {
+          "key": "timeout",
+          "type": "number",
+          "value": 30,
+          "describe": "超时时间（秒）"
+        },
+        {
+          "key": "temperature",
+          "type": "number",
+          "value": 0.7,
+          "describe": "温度"
+        },
+        {
+          "key": "max_tokens",
+          "type": "number",
+          "value": 2048,
+          "describe": "最大令牌数"
+        },
+        {
+          "key": "top_k",
+          "type": "number",
+          "value": 40,
+          "describe": "Top K"
+        },
+        {
+          "key": "top_p",
+          "type": "number",
+          "value": 0.9,
+          "describe": "Top P"
+        },
+        {
+          "key": "num_gpu",
+          "type": "number",
+          "value": 1,
+          "describe": "Num GPU"
+        },
+        {
+          "key": "repeat_penalty",
+          "type": "number",
+          "value": 1.1,
+          "describe": "Repeat Penalty"
+        },
+        {
+          "key": "repeat_last_n",
+          "type": "number",
+          "value": 64,
+          "describe": "Repeat Last N"
+        },
+        {
+          "key": "tfs_z",
+          "type": "number",
+          "value": 1.0,
+          "describe": "TFS-Z"
+        },
+        {
+          "key": "num_keep",
+          "type": "number",
+          "value": 0,
+          "describe": "Num Keep"
+        },
+        {
+          "key": "num_thread",
+          "type": "number",
+          "value": 4,
+          "describe": "Num Thread"
+        },
+        {
+          "key": "use_mmap",
+          "type": "boolean",
+          "value": true,
+          "describe": "使用 mmap"
+        },
+        {
+          "key": "use_mlock",
+          "type": "boolean",
+          "value": false,
+          "describe": "使用 mlock"
+        },
+        {
+          "key": "selected_model",
+          "type": "string",
+          "value": "",
+          "describe": "选择的模型"
+        },
+        {
+          "key": "prompts",
+          "type": "array",
+          "value": [
+            {
+              "id": "1",
+              "title": "默认提示词",
+              "content": "请帮我处理以下内容："
+            }
+          ],
+          "describe": "提示词列表"
+        },
+        {
+          "key": "selected_prompt",
+          "type": "string",
+          "value": "1",
+          "describe": "选择的提示词ID"
+        }
+      ]
+    },
+    {
+      "name": "translation",
+      "description": "翻译服务设置",
+      "settings": [
+        {
+          "key": "selected_service",
+          "type": "string",
+          "value": "ollama",
+          "describe": "选择的翻译服务"
+        },
+        {
+          "key": "enabled",
+          "type": "boolean",
+          "value": true,
+          "describe": "启用翻译服务"
+        }
+      ]
+    }
+  ]
+}
